@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiru Venkatesh — @lockintiru</title>
+<meta name="description" content="AI Engineer, full-stack developer and builder. Building in public, building with AI.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <a href="#top" class="logo"><span class="accent">T</span>IRU VENKATESH.</a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#about" class="nav-link">ABOUT</a>
+    <a href="#skills" class="nav-link">SKILLS</a>
+    <a href="#projects" class="nav-link">PROJECTS</a>
+    <a href="#contact" class="nav-link">CONTACT</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+
+  <svg class="web web-tl" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" stroke="#4a4f57" stroke-width="1" fill="none">
+    <path d="M0 0 L200 200 M0 40 L140 200 M0 80 L100 200 M0 120 L70 200 M0 160 L40 200 M40 0 L200 160 M80 0 L200 120 M120 0 L200 80 M160 0 L200 40"/>
+    <path d="M0 0 Q60 60 40 200 M0 0 Q90 70 100 200 M0 0 Q120 90 160 200 M0 0 Q40 40 0 100 M0 0 Q70 60 0 150"/>
+  </svg>
+  <svg class="web web-br" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" stroke="#4a4f57" stroke-width="1" fill="none">
+    <path d="M200 200 L0 0 M200 160 L60 0 M200 120 L100 0 M200 80 L130 0 M200 40 L160 0 M160 200 L0 40 M120 200 L0 80 M80 200 L0 120 M40 200 L0 160"/>
+    <path d="M200 200 Q140 140 160 0 M200 200 Q110 130 100 0 M200 200 Q80 110 40 0 M200 200 Q160 160 200 100 M200 200 Q130 140 200 50"/>
+  </svg>
+
+  <svg class="grapple" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <line class="grapple-cable" x1="270" y1="0" x2="40" y2="380"/>
+    <g class="grapple-hook">
+      <path d="M0 0 L-11 -15 M0 0 L11 -15 M0 0 L0 -20 M-11 -15 L0 -20 L11 -15"/>
+    </g>
+    <circle class="grapple-anchor" cx="40" cy="380" r="3"/>
+  </svg>
+
+  <div class="hero-copy">
+    <p class="eyebrow reveal-up">BUILDING IN PUBLIC. BUILDING WITH AI.</p>
+    <h1 class="hero-name reveal-up" style="--d:.08s">TIRU<br>VENKATESH.</h1>
+    <p class="hero-role reveal-up" style="--d:.16s">AI ENGINEER &nbsp;•&nbsp; FULL-STACK DEVELOPER &nbsp;•&nbsp; BUILDER</p>
+    <p class="hero-desc reveal-up" style="--d:.22s">I build intelligent products, experiment with AI, and document the process.</p>
+
+    <div class="btn-row reveal-up" style="--d:.3s">
+      <a href="#projects" class="btn btn-primary">EXPLORE MY BUILDS</a>
+      <a href="#" class="btn btn-secondary" download>&#8681; RESUME</a>
+    </div>
+  </div>
+
+  <div class="hero-art" id="heroArt">
+    <img class="art-batman" src="images/batman.jpg" alt="Batman" loading="eager">
+    <img class="art-portrait" src="images/portrait.png" alt="Tiru Venkatesh" loading="eager">
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="art-fade-left"></div>
+    <div class="art-fade-bottom"></div>
+    <p class="unmask-hint">MOVE YOUR CURSOR TO UNMASK</p>
+
+    <button type="button" class="bang-btn" id="bangBtn" aria-label="Trigger comic bang effect">
+      <span class="bang-btn-dot"></span>
+    </button>
+    <div class="bang-flash" id="bangFlash" aria-hidden="true">
+      <span class="bang-burst"></span>
+      <span class="bang-burst bang-burst-2"></span>
+      <span class="bang-text">BANG!</span>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>SCROLL</span>
+    <span class="scroll-bar"></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<section class="marquee-section" aria-hidden="true">
+  <div class="marquee-row row-red">
+    <div class="marquee-track">
+      <!-- content is duplicated back to back so the scroll loop has no seam -->
+      <span class="m-item">AI ENGINEERING</span><span class="m-icon">◆</span>
+      <span class="m-item">LLM SYSTEMS</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">RAG PIPELINES</span><span class="m-icon">◆</span>
+      <span class="m-item">FULL-STACK DEV</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">AI ENGINEERING</span><span class="m-icon">◆</span>
+      <span class="m-item">LLM SYSTEMS</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">RAG PIPELINES</span><span class="m-icon">◆</span>
+      <span class="m-item">FULL-STACK DEV</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+    </div>
+  </div>
+  <div class="marquee-row row-black">
+    <div class="marquee-track track-reverse">
+      <span class="m-item">AGENT SYSTEMS</span><span class="m-icon">◆</span>
+      <span class="m-item">BUILDING IN PUBLIC</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">PRODUCT ENGINEERING</span><span class="m-icon">◆</span>
+      <span class="m-item">@LOCKINTIRU</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">AGENT SYSTEMS</span><span class="m-icon">◆</span>
+      <span class="m-item">BUILDING IN PUBLIC</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+      <span class="m-item">PRODUCT ENGINEERING</span><span class="m-icon">◆</span>
+      <span class="m-item">@LOCKINTIRU</span><span class="m-thumb"><img src="images/banner.png" alt=""></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <p class="section-label reveal">ABOUT</p>
+    <h2 class="section-statement reveal">I build things to understand how they work.</h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I'm Tiru — a CSE student, AI engineer and builder documenting the process of turning ideas into working products.</p>
+        <p>My current focus is understanding AI from the inside out — especially LLMs, RAG, agents and the systems around them.</p>
+        <p>I learn by building, breaking, debugging and shipping.</p>
+        <p>This portfolio is a snapshot of what I'm building right now.</p>
+
+        <p class="stack-label">PRIMARY TECH STACK</p>
+        <div class="stack-pills">
+          <span class="pill">Python</span>
+          <span class="pill">React</span>
+          <span class="pill">Next.js</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">Docker</span>
+        </div>
+
+        <div class="build-loop">
+          <span class="loop-word">BUILD</span>
+          <span class="loop-arrow">→</span>
+          <span class="loop-word">BREAK</span>
+          <span class="loop-arrow">→</span>
+          <span class="loop-word">LEARN</span>
+          <span class="loop-arrow">→</span>
+          <span class="loop-word">SHIP</span>
+        </div>
+      </div>
+
+      <div class="about-photo-wrap reveal">
+        <span class="photo-line"></span>
+        <div class="about-photo">
+          <img src="images/portrait.png" alt="Tiru Venkatesh">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CURRENTLY LOCKED IN ============ -->
+<section class="section focus">
+  <div class="section-inner">
+    <div class="focus-head reveal">
+      <p class="section-label">CURRENTLY LOCKED IN</p>
+      <p class="status-pill"><span class="dot"></span> CURRENTLY BUILDING</p>
+    </div>
+
+    <div class="focus-grid">
+      <div class="focus-item reveal"><span class="focus-index">01</span><span class="focus-name">LLMs</span></div>
+      <div class="focus-item reveal"><span class="focus-index">02</span><span class="focus-name">AI SYSTEMS</span></div>
+      <div class="focus-item reveal"><span class="focus-index">03</span><span class="focus-name">FULL-STACK PRODUCTS</span></div>
+      <div class="focus-item reveal"><span class="focus-index">04</span><span class="focus-name">BUILDING IN PUBLIC</span></div>
+    </div>
+
+    <p class="focus-direction reveal">CURRENT DIRECTION — <span class="accent">RealMind AI</span> / Virtual Factory AI</p>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills" id="skills">
+  <div class="bat-pattern" aria-hidden="true"></div>
+
+  <img class="skills-batman" src="images/batman-arsenal.png" alt="" aria-hidden="true" loading="lazy">
+
+  <div class="section-inner">
+    <p class="section-label reveal">ARSENAL &amp; EXPERTISE</p>
+    <h2 class="section-statement reveal">TECHNICAL SKILLS.<span class="skills-rule"></span></h2>
+
+    <div class="skills-arsenal">
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">REACT / NEXT.JS</p>
+            <p class="skill-card-cat">FRONTEND</p>
+          </div>
+        </div>
+        <span class="skill-pill">ADVANCED</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">NODE.JS &amp; EXPRESS</p>
+            <p class="skill-card-cat">BACKEND</p>
+          </div>
+        </div>
+        <span class="skill-pill">ADVANCED</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">PYTHON / AI &amp; ML</p>
+            <p class="skill-card-cat">LANGUAGES</p>
+          </div>
+        </div>
+        <span class="skill-pill">ADVANCED</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">LLMS &amp; RAG</p>
+            <p class="skill-card-cat">AI</p>
+          </div>
+        </div>
+        <span class="skill-pill">PROFICIENT</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">AI AGENTS</p>
+            <p class="skill-card-cat">AI</p>
+          </div>
+        </div>
+        <span class="skill-pill">PROFICIENT</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">JAVASCRIPT / TS</p>
+            <p class="skill-card-cat">LANGUAGES</p>
+          </div>
+        </div>
+        <span class="skill-pill">ADVANCED</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">DOCKER &amp; GIT</p>
+            <p class="skill-card-cat">TOOLS</p>
+          </div>
+        </div>
+        <span class="skill-pill">PROFICIENT</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-main">
+          <span class="skill-dot"></span>
+          <div>
+            <p class="skill-card-name">FASTAPI</p>
+            <p class="skill-card-cat">BACKEND</p>
+          </div>
+        </div>
+        <span class="skill-pill">PROFICIENT</span>
+      </div>
+    </div>
+
+    <div class="learning-strip reveal">
+      <p class="stack-label">CURRENTLY LEARNING</p>
+      <div class="learning-path">
+        <span>Neural Networks</span>
+        <span class="path-arrow">↓</span>
+        <span>Transformers</span>
+        <span class="path-arrow">↓</span>
+        <span>LLMs</span>
+        <span class="path-arrow">↓</span>
+        <span>RAG</span>
+        <span class="path-arrow">↓</span>
+        <span class="highlight">Agents</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section projects" id="projects">
+  <div class="equipment-layer" aria-hidden="true">
+    <img class="equip-item equip-rifle" src="images/gun1.png" alt="" loading="lazy">
+    <img class="equip-item equip-pistol" src="images/pistol.png" alt="" loading="lazy">
+  </div>
+
+  <div class="section-inner">
+    <p class="section-label reveal">SELECTED BUILDS</p>
+
+    <article class="project reveal">
+      <div class="project-index">01</div>
+      <div class="project-body">
+        <p class="project-label">AI SYSTEMS / PRODUCT</p>
+        <h3 class="project-title">REALMIND AI</h3>
+        <p class="project-desc">RealMind AI is Tiru's direction toward building intelligent AI systems and product infrastructure.</p>
+        <p class="project-highlight">AI &nbsp;•&nbsp; SYSTEMS &nbsp;•&nbsp; PRODUCT ENGINEERING</p>
+        <div class="project-actions">
+          <a href="#" class="btn btn-primary btn-sm">VIEW PROJECT</a>
+          <a href="#" class="btn btn-secondary btn-sm">GITHUB</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project reveal">
+      <div class="project-index">02</div>
+      <div class="project-body">
+        <p class="project-label">AI / HACKATHON</p>
+        <h3 class="project-title">CIVIC-IQ</h3>
+        <p class="project-desc">An AI-powered civic intelligence platform that transforms citizen complaints into actionable decisions.</p>
+
+        <div class="project-flow">
+          <span>COMPLAINT</span>
+          <span class="flow-arrow">↓</span>
+          <span>AI ANALYSIS</span>
+          <span class="flow-arrow">↓</span>
+          <span>PRIORITY SCORE</span>
+          <span class="flow-arrow">↓</span>
+          <span>DUPLICATE DETECTION</span>
+          <span class="flow-arrow">↓</span>
+          <span>DEPARTMENT ROUTING</span>
+        </div>
+
+        <p class="project-highlight">Groq &nbsp;•&nbsp; FastAPI &nbsp;•&nbsp; React &nbsp;•&nbsp; Firebase</p>
+        <div class="project-actions">
+          <a href="#" class="btn btn-primary btn-sm">LIVE DEMO</a>
+          <a href="#" class="btn btn-secondary btn-sm">GITHUB</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project reveal">
+      <div class="project-index">03</div>
+      <div class="project-body">
+        <p class="project-label">LEARNING IN PUBLIC</p>
+        <h3 class="project-title">AI / LLM EXPERIMENTS</h3>
+        <p class="project-desc">A growing collection of experiments while going deeper into how modern AI systems actually work.</p>
+
+        <div class="project-flow project-flow-inline">
+          <span>Neural Networks</span><span class="flow-sep">·</span>
+          <span>Transformers</span><span class="flow-sep">·</span>
+          <span>LLMs</span><span class="flow-sep">·</span>
+          <span>RAG</span><span class="flow-sep">·</span>
+          <span>Agents</span>
+        </div>
+
+        <div class="project-actions">
+          <a href="#" class="btn btn-primary btn-sm">EXPLORE LAB</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ BUILD LOG ============ -->
+<section class="section buildlog">
+  <div class="section-inner">
+    <p class="section-label reveal">BUILD LOG</p>
+
+    <div class="timeline">
+      <div class="timeline-year reveal">2026</div>
+      <ul class="timeline-list">
+        <li class="reveal">Building AI products</li>
+        <li class="reveal">Deep diving into LLMs</li>
+        <li class="reveal">Shipping hackathon projects</li>
+        <li class="reveal">Building RealMind AI</li>
+        <li class="reveal">Documenting the journey</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI LAB ============ -->
+<section class="section ailab">
+  <div class="equipment-layer" aria-hidden="true">
+    <img class="equip-item equip-smoke" src="images/smoke.png" alt="" loading="lazy">
+    <img class="equip-item equip-grenade" src="images/bomb.png" alt="" loading="lazy">
+  </div>
+
+  <div class="section-inner">
+    <p class="section-label reveal">AI LAB</p>
+    <h2 class="section-statement reveal">Where ideas become experiments.</h2>
+
+    <div class="lab-grid">
+      <div class="lab-module reveal">LLM PLAYGROUND</div>
+      <div class="lab-module reveal">RAG EXPERIMENTS</div>
+      <div class="lab-module reveal">AGENT SYSTEMS</div>
+      <div class="lab-module reveal">VISION</div>
+      <div class="lab-module reveal">PROMPT LAB</div>
+    </div>
+
+    <a href="#" class="btn btn-primary reveal">ENTER THE LAB →</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="section-inner">
+    <h2 class="contact-heading reveal">HAVE AN INTERESTING<br>PROBLEM?</h2>
+    <p class="contact-sub reveal">Let's build something ridiculous.</p>
+
+    <div class="contact-links reveal">
+      <a href="mailto:hello@lockintiru.dev">EMAIL</a>
+      <a href="#" target="_blank" rel="noopener">GITHUB</a>
+      <a href="#" target="_blank" rel="noopener">LINKEDIN</a>
+      <a href="#" target="_blank" rel="noopener">INSTAGRAM</a>
+    </div>
+
+    <p class="handle reveal">@lockintiru</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <span>© 2026 TIRU VENKATESH.</span>
+  <span class="footer-locked">LOCKED IN.</span>
+  <span>@LOCKINTIRU</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
